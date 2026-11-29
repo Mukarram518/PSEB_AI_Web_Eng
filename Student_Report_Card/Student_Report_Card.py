@@ -73,4 +73,3 @@ for  result in Results:
 class_average=Class_average/len(Results)
 print(f"Class Average: {round(class_average,2)}%")
 print(Results)
-
