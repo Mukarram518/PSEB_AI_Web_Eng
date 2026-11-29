@@ -11,7 +11,7 @@ def get_marks(subject):
     
 def calculate_result(marks):
     total=sum(marks)
-    percentage=(total/300)*100
+    percentage=(total/(len(marks))*100)*100
     grade=""
     Result=""
     if percentage>=80:
@@ -31,11 +31,14 @@ def calculate_result(marks):
     rounded_percentage=round(percentage,2)
     return total, rounded_percentage, grade,Result
 
+
+
+
 number_of_students=int(input("Enter number of students: "))
 Results=[]
 for i in range(number_of_students):
     print(f"Student {i+1}:")
-    name=input("Enter student name: ")
+    name=input("Enter student name: ").title()
     Eng_marks=get_marks(SUBJECTS[0])
     Math_marks=get_marks(SUBJECTS[1])
     comp_marks=get_marks(SUBJECTS[2])
@@ -46,10 +49,9 @@ for i in range(number_of_students):
 
 Topper_percentage=0
 Class_average=0
-
+Topper_name=""
 for result in Results:
     name, Eng_marks, Math_marks, comp_marks, total, percentage, grade,Result=result
-
     if percentage>Topper_percentage:
         Topper_percentage=percentage
         Topper_name=name
