@@ -16,6 +16,6 @@ def num(n):
     if n == 0:
         return 1
     else:
-        return n * num(n-1)
+        return n * num(n-1) 
 fact = num(5)
 print(fact)
