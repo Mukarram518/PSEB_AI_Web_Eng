@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Admission Form</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #eef2f6;
+            color: #504f4f;
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e3a8a;
+            margin-bottom: 5px;
+        }
+
+        p {
+            text-align: center;
+            color: #64748b;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        body > hr {
+            display: none;
+        }
+
+        form {
+            max-width: 550px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px 35px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        form hr {
+            border: none;
+            border-top: 1px solid #e2e8f0;
+            margin: 25px 0;
+        }
+
+        h3 {
+            color: #1e3a8a;
+            font-size: 18px;
+            margin-top: 0;
+            margin-bottom: 18px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        label {
+            font-weight: 600;
+            font-size: 14px;
+            color: #334155;
+        }
+
+        /* Keep radio & checkbox labels normal weight */
+        input[type="radio"] + label,
+        input[type="checkbox"] + label {
+            font-weight: normal;
+            margin-right: 15px;
+            cursor: pointer;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px 12px;
+            margin-top: 6px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 14px;
+            font-family: inherit;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="tel"]:focus,
+        input[type="date"]:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+        }
+
+        input[type="file"] {
+            margin-top: 8px;
+            font-size: 14px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-top: 8px;
+            accent-color: #2563eb;
+            cursor: pointer;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 10px 22px;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        input[type="submit"] {
+            background-color: #2563eb;
+            color: #ffffff;
+            margin-right: 10px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #1d4ed8;
+        }
+
+        input[type="reset"] {
+            background-color: #e2e8f0;
+            color: #334155;
+        }
+
+        input[type="reset"]:hover {
+            background-color: #cbd5e1;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Student Admission Form</h1>
+    <p>Please fill out the form below to apply for admission.</p>
+    <hr>
+
+    <form action="#" method="post">
+
+        <h3>Personal Information</h3>
+
+        <label for="fname">First Name:</label><br>
+        <input type="text" id="fname" name="fname" required><br><br>
+
+        <label for="lname">Last Name:</label><br>
+        <input type="text" id="lname" name="lname" required><br><br>
+
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="phone">Phone Number:</label><br>
+        <input type="tel" id="phone" name="phone" required><br><br>
+
+        <label for="address">Home Address:</label><br>
+        <textarea id="address" name="address" rows="4" cols="30"></textarea><br><br>
+
+        <hr>
+
+        <h3>Academic Information</h3>
+
+        <label for="course">Select Course:</label><br>
+        <select id="course" name="course">
+            <option value="cs">Computer Science</option>
+            <option value="business">Business Administration</option>
+            <option value="arts">Arts & Humanities</option>
+            <option value="science">General Science</option>
+        </select><br><br>
+
+        <label for="prev_school">Previous School Name:</label><br>
+        <input type="text" id="prev_school" name="prev_school"><br><br>
+
+        <label for="photo">Upload Student Photo:</label><br>
+        <input type="file" id="photo" name="photo"><br><br>
+
+        <hr>
+
+        <input type="checkbox" id="agree" name="agree" required>
+        <label for="agree">I confirm that all information provided is correct.</label><br><br>
+
+        <input type="submit" value="Submit Form">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>
